@@ -1,0 +1,10 @@
+name: MuffetState
+version: 1.0
+main: ru.muffetcraft.muffetstate.MuffetState
+api-version: '26.3'
+softdepend: [MuffetLevel]
+commands:
+  state:
+    description: Открыть сундучное меню статистики игрока
+    aliases: [stats]
+    usage: /state [игрок]
